@@ -1,6 +1,51 @@
 
 const menuButton = document.getElementById("menu-toggle");
 const navLinks = document.getElementById("nav-links");
+const themeButton = document.getElementById("theme-toggle");
+const themeIcon = themeButton.querySelector(".theme-icon");
+const themePreference = window.matchMedia("(prefers-color-scheme: dark)");
+
+function applyTheme(theme) {
+    const isDark = theme === "dark";
+
+    document.documentElement.dataset.theme = theme;
+    themeButton.setAttribute(
+        "aria-label",
+        isDark ? "Switch to light mode" : "Switch to dark mode"
+    );
+    themeButton.setAttribute(
+        "title",
+        isDark ? "Switch to light mode" : "Switch to dark mode"
+    );
+    themeIcon.textContent = isDark ? "☀" : "☾";
+}
+
+themeButton.addEventListener("click", function () {
+    const currentTheme = document.documentElement.dataset.theme;
+    const nextTheme = currentTheme === "dark" ? "light" : "dark";
+
+    applyTheme(nextTheme);
+
+    try {
+        localStorage.setItem("portfolio-theme", nextTheme);
+    } catch (error) {
+        // The selected theme remains active for this page if storage is unavailable.
+    }
+});
+
+themePreference.addEventListener("change", function (event) {
+    try {
+        if (localStorage.getItem("portfolio-theme")) {
+            return;
+        }
+    } catch (error) {
+        // Fall back to the current system preference.
+    }
+
+    applyTheme(event.matches ? "dark" : "light");
+});
+
+applyTheme(document.documentElement.dataset.theme || "light");
 
 // Open and close the mobile navigation menu
 menuButton.addEventListener("click", function () {

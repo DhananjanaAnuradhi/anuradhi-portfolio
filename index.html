@@ -10,6 +10,21 @@
     <meta name="description"
           content="Software Engineering portfolio of L.M.N.D. Anuradhi.">
 
+    <script>
+        (function () {
+            try {
+                var savedTheme = localStorage.getItem("portfolio-theme");
+                var preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches
+                    ? "dark"
+                    : "light";
+
+                document.documentElement.dataset.theme = savedTheme || preferredTheme;
+            } catch (error) {
+                document.documentElement.dataset.theme = "light";
+            }
+        })();
+    </script>
+
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
@@ -21,13 +36,6 @@
         <nav class="navbar container">
             <a href="#home" class="logo">ANURADHI<span>.</span></a>
 
-            <button class="menu-toggle"
-                    id="menu-toggle"
-                    aria-label="Open navigation"
-                    aria-expanded="false">
-                ☰
-            </button>
-
             <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -36,6 +44,24 @@
                 <li><a href="#education">Education</a></li>
                 <li><a href="#contact" class="contact-button">Contact</a></li>
             </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle"
+                        id="theme-toggle"
+                        type="button"
+                        aria-label="Switch to dark mode"
+                        title="Switch to dark mode">
+                    <span class="theme-icon" aria-hidden="true">☾</span>
+                </button>
+
+                <button class="menu-toggle"
+                        id="menu-toggle"
+                        type="button"
+                        aria-label="Open navigation"
+                        aria-expanded="false">
+                    ☰
+                </button>
+            </div>
         </nav>
     </header>
 
