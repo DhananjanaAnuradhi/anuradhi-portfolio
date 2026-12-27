@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c25">
+  <meta name="description" content="Portfolio of L.M.N.D. Anuradhi — Computer Science graduate focused on software quality assurance, software engineering and reliable digital products.">
+  <meta name="author" content="L.M.N.D. Anuradhi">
+  <meta property="og:title" content="L.M.N.D. Anuradhi | QA & Software Engineering">
+  <meta property="og:description" content="Explore my experience, projects, technical skills and professional journey.">
+  <meta property="og:type" content="website">
+  <title>L.M.N.D. Anuradhi | QA & Software Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('portfolio-theme');
+        document.documentElement.dataset.theme = saved || 'dark';
+      } catch (_) { document.documentElement.dataset.theme = 'dark'; }
+    })();
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Anuradhi home"><span class="brand-mark">A</span><span>ANURADHI<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a class="nav-cta" href="#contact">Let's talk <span>↗</span></a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="icon-button" id="search-open" type="button" aria-label="Search portfolio" title="Search (Ctrl or Cmd + K)">⌕</button>
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme"><span class="theme-icon">☼</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="home">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="availability"><span class="pulse-dot"></span> OPEN TO SUITABLE IT OPPORTUNITIES <span class="availability-line"></span></div>
+          <p class="hero-overline">HELLO, I'M</p>
+          <h1>Dhananjana<br><span>Anuradhi.</span></h1>
+          <div class="hero-role"><span class="role-marker">✳</span> Computer Science Graduate <span class="role-divider">/</span> QA-focused Software Professional</div>
+          <p class="hero-summary">I care about how software works, how people experience it, and how we can make it more reliable. My experience spans ERP development and testing, application support, information management and academic projects.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span>↗</span></a>
+            <a class="button button-quiet" href="./assets/Dhananjana%20Anuradhi%20Resume.pdf" download="Dhananjana-Anuradhi-CV.pdf">Download CV <span>↓</span></a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/dhananjana-anuradhi/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+            <a href="https://github.com/DhananjanaAnuradhi" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+            <a href="mailto:dhanjanaanuradhi@gmail.com">Email <span>↗</span></a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-grid" aria-hidden="true"></div>
+          <div class="portrait-frame"><img src="assets/L.M.N.D. Anuradhi - Profile Photo.png" alt="Portrait of L.M.N.D. Anuradhi" width="520" height="620"></div>
+          <div class="portrait-index">01 <span>/</span> THE PERSON BEHIND THE WORK</div>
+          <div class="floating-card floating-card-top"><span class="floating-icon">⌘</span><span><strong>Quality-minded</strong><small>Curious by nature</small></span></div>
+          <div class="floating-card floating-card-bottom"><span class="floating-status"></span><span><strong>Currently growing</strong><small>QA · API · Automation</small></span></div>
+          <span class="visual-orbit orbit-one" aria-hidden="true"></span><span class="visual-orbit orbit-two" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>BASED IN SRI LANKA</span><span class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></span><span>SOFTWARE QUALITY · ENGINEERING</span></div>
+    </section>
+
+    <section class="intro-section section-shell" id="about">
+      <div class="container intro-grid">
+        <div class="section-heading"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><h2>Building with care.<br><span>Thinking in quality.</span></h2></div>
+        <div class="intro-copy">
+          <p class="intro-lead">I'm a Computer Science graduate who enjoys understanding how systems work and finding ways to make them better.</p>
+          <p>I completed my <strong>BSc (Hons) in Computer Science (Software Engineering)</strong> at the University of Wolverhampton, delivered through CINEC Campus, with <strong>Second Class (First Division)</strong>.</p>
+          <p>At International Construction Consortium (Pvt) Ltd, I gained nine months of experience in ERP software development, testing, debugging and maintenance. At the Institute of Human Resource Advancement, University of Colombo, I supported administrative applications, employee information systems, data handling and reporting.</p>
+          <p>My primary career direction is Software Quality Assurance. I am strengthening my skills in structured testing, API validation, SQL and test automation while continuing to build my software engineering foundation.</p>
+          <a class="text-link" href="#experience">Explore my journey <span>↗</span></a>
+        </div>
+      </div>
+      <div class="container proof-strip">
+        <div class="proof-item"><strong>BSc (Hons)</strong><span>Computer Science</span></div>
+        <div class="proof-item"><strong>9 months</strong><span>Software Engineering internship</span></div>
+        <div class="proof-item"><strong>2 organisations</strong><span>Professional experience at ICC & IHRA</span></div>
+        <div class="proof-item"><strong>QA focused</strong><span>Current career direction</span></div>
+      </div>
+    </section>
+
+    <section class="work-section section-shell" id="work">
+      <div class="container">
+        <div class="section-topline"><div class="section-heading"><p class="eyebrow">02 / SELECTED WORK</p><h2>Projects & <span>experiments.</span></h2></div><p class="section-side-note">A selection of academic, professional and personal work. Each project represents a different part of my learning and experience.</p></div>
+        <div class="filter-row" role="group" aria-label="Filter projects">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span>04</span></button>
+          <button class="filter-button" type="button" data-filter="development" aria-pressed="false">Development</button>
+          <button class="filter-button" type="button" data-filter="quality" aria-pressed="false">Quality & testing</button>
+          <button class="filter-button" type="button" data-filter="research" aria-pressed="false">Research</button>
+        </div>
+        <div class="project-grid" id="project-grid">
+          <article class="project-card project-featured" data-category="research development" data-search="pharmacy management seasonal sales prediction inventory alerts php mysql random forest research">
+            <div class="project-art art-pharmacy"><div class="art-window"><div class="art-window-bar"><i></i><i></i><i></i><span>PHARMACY / ANALYTICS</span></div><div class="art-dashboard"><div class="art-side"></div><div class="art-main"><div class="art-chart-label">Seasonal demand overview</div><div class="art-bars"><i style="height:32%"></i><i style="height:54%"></i><i style="height:43%"></i><i style="height:76%"></i><i style="height:61%"></i><i style="height:88%"></i><i style="height:70%"></i><i style="height:96%"></i></div><div class="art-chart-line"></div></div></div></div><span class="art-number">01</span></div>
+            <div class="project-card-content"><div class="project-meta"><span>FINAL-YEAR RESEARCH</span><span class="status-pill">Academic project</span></div><h3>Pharmacy Management System</h3><p>Exploring seasonal medicine sales prediction and inventory alerts through a pharmacy management prototype.</p><div class="tag-list"><span>PHP</span><span>MySQL</span><span>Random Forest</span><span>Data Analysis</span></div><button class="project-open" type="button" data-project="pharmacy">Explore case study <span>↗</span></button></div>
+          </article>
+          <article class="project-card" data-category="development quality" data-search="testflow test management platform react java spring boot mariadb test cases test execution">
+            <div class="project-art art-testflow"><div class="testflow-ui"><div class="tf-sidebar"><b>TF.</b><i></i><i></i><i></i><i></i></div><div class="tf-content"><div class="tf-head"><span>Workspace overview</span><b>•••</b></div><div class="tf-stats"><i></i><i></i><i></i></div><div class="tf-table"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div></div><span class="art-number">02</span></div>
+            <div class="project-card-content"><div class="project-meta"><span>FULL-STACK / QA PROJECT</span><span class="status-pill status-progress">In development</span></div><h3>TestFlow</h3><p>A test management platform concept for organising projects, test cases, test execution and defect tracking.</p><div class="tag-list"><span>React</span><span>Java 21</span><span>Spring Boot</span><span>MariaDB</span></div><button class="project-open" type="button" data-project="testflow">Explore case study <span>↗</span></button></div>
+          </article>
+          <article class="project-card" data-category="development" data-search="employee history management system microsoft access ihra employee data application support reporting confidential">
+            <div class="project-art art-employee"><div class="employee-sheet"><div class="sheet-top"><span>EMPLOYEE RECORDS</span><b>•••</b></div><div class="sheet-row sheet-head"><i></i><i></i><i></i></div><div class="sheet-row"><i></i><i></i><i></i></div><div class="sheet-row"><i></i><i></i><i></i></div><div class="sheet-row"><i></i><i></i><i></i></div><div class="sheet-row"><i></i><i></i><i></i></div><div class="sheet-foot">INFORMATION MANAGEMENT</div></div><span class="art-number">03</span></div>
+            <div class="project-card-content"><div class="project-meta"><span>WORKPLACE SYSTEM</span><span class="status-pill">Professional experience</span></div><h3>Employee History Management System</h3><p>Supported an internal system for employee information, history records, updates, retrieval and reporting at IHRA.</p><div class="tag-list"><span>Microsoft Access</span><span>Data Management</span><span>Reporting</span></div><button class="project-open" type="button" data-project="employee">Explore case study <span>↗</span></button></div>
+          </article>
+          <article class="project-card" data-category="development quality" data-search="personal portfolio website html css javascript responsive accessible website">
+            <div class="project-art art-portfolio"><div class="portfolio-browser"><div class="browser-top"><i></i><i></i><i></i><span>anuradhi / portfolio</span></div><div class="browser-body"><small>PORTFOLIO / 2026</small><b>Designing a<br><em>digital presence.</em></b><div class="browser-chip">HTML · CSS · JS</div></div></div><span class="art-number">04</span></div>
+            <div class="project-card-content"><div class="project-meta"><span>PERSONAL PROJECT</span><span class="status-pill">Continuously improving</span></div><h3>Personal Portfolio Website</h3><p>A responsive professional website presenting my background, projects, technical skills and career direction.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Accessibility</span></div><button class="project-open" type="button" data-project="portfolio">Explore case study <span>↗</span></button></div>
+          </article>
+        </div>
+        <p class="project-footnote">Professional workplace materials are described at a high level only. Confidential employee information, internal screenshots and proprietary source code are not published.</p>
+      </div>
+    </section>
+
+    <section class="experience-section section-shell" id="experience">
+      <div class="container">
+        <div class="section-topline"><div class="section-heading"><p class="eyebrow">03 / WHERE I'VE LEARNED & CONTRIBUTED</p><h2>Experience <span>in practice.</span></h2></div><button class="outline-button" id="timeline-toggle" type="button" aria-expanded="false">Expand all details <span>＋</span></button></div>
+        <div class="experience-list">
+          <article class="experience-entry is-open"><div class="experience-rail"><span class="experience-dot"></span><span class="experience-period">FEB — DEC 2026</span></div><div class="experience-content"><div class="experience-heading"><div><p class="experience-type">APPLICATION SUPPORT · INFORMATION MANAGEMENT</p><h3>Computer Application Assistant</h3><p class="experience-org">Institute of Human Resource Advancement (IHRA), University of Colombo</p></div><span class="experience-index">01</span></div><div class="experience-details"><ul><li>Supported the Employee Data Collection and History Management System and related administrative application activities.</li><li>Handled employee information updates, data organisation, information retrieval and report preparation.</li><li>Provided application support and troubleshooting while working with confidential administrative records.</li><li>Supported institutional data collection activities and documentation for reporting.</li></ul></div><button class="details-toggle" type="button" aria-expanded="true">Show less <span>↑</span></button></div></article>
+          <article class="experience-entry"><div class="experience-rail"><span class="experience-dot"></span><span class="experience-period">9-MONTH INTERNSHIP · ENDED AUG 2025</span></div><div class="experience-content"><div class="experience-heading"><div><p class="experience-type">SOFTWARE DEVELOPMENT · ERP TESTING</p><h3>Software Engineering Intern</h3><p class="experience-org">ERP Division, International Construction Consortium (Pvt) Ltd</p></div><span class="experience-index">02</span></div><div class="experience-details"><ul><li>Contributed to ERP application development, testing, debugging and maintenance activities.</li><li>Prepared and executed test cases, carried out peer testing and smoke testing, and documented defects.</li><li>Worked with application workflows, forms and administrative tasks while collaborating with the development team.</li><li>Gained exposure to Business Central and OData-related workflows.</li></ul></div><button class="details-toggle" type="button" aria-expanded="false">Show details <span>↓</span></button></div></article>
+          <article class="experience-entry"><div class="experience-rail"><span class="experience-dot"></span><span class="experience-period">AUG — DEC 2025</span></div><div class="experience-content"><div class="experience-heading"><div><p class="experience-type">TEACHING · ACADEMIC COORDINATION</p><h3>Program Coordinator – Computing</h3><p class="experience-org">IDM Nations Campus International</p></div><span class="experience-index">03</span></div><div class="experience-details"><ul><li>Delivered computing lessons and practical sessions and supported student learning.</li><li>Prepared learning materials, assisted with assessments and coordinated academic activities.</li></ul></div><button class="details-toggle" type="button" aria-expanded="false">Show details <span>↓</span></button></div></article>
+          <article class="experience-entry"><div class="experience-rail"><span class="experience-dot"></span><span class="experience-period">SHORT-TERM</span></div><div class="experience-content"><div class="experience-heading"><div><p class="experience-type">COMPUTER EDUCATION</p><h3>Computer Instructor</h3><p class="experience-org">NIBM, Matara Branch</p></div><span class="experience-index">04</span></div><div class="experience-details"><ul><li>Supported computer instruction and student learning during a short-term teaching engagement.</li></ul></div><button class="details-toggle" type="button" aria-expanded="false">Show details <span>↓</span></button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-section section-shell" id="skills">
+      <div class="container">
+        <div class="section-topline"><div class="section-heading"><p class="eyebrow">04 / MY TOOLKIT</p><h2>Skills that <span>keep growing.</span></h2></div><p class="section-side-note">A transparent view of my technical foundation and current learning focus. Select a focus area to explore the related tools.</p></div>
+        <div class="skills-layout">
+          <div class="skill-tabs" role="tablist" aria-label="Skill categories">
+            <button class="skill-tab is-active" type="button" role="tab" aria-selected="true" data-skill="qa">Quality assurance <span>01</span></button>
+            <button class="skill-tab" type="button" role="tab" aria-selected="false" data-skill="api">API & databases <span>02</span></button>
+            <button class="skill-tab" type="button" role="tab" aria-selected="false" data-skill="dev">Development <span>03</span></button>
+            <button class="skill-tab" type="button" role="tab" aria-selected="false" data-skill="tools">Tools & ways of working <span>04</span></button>
+          </div>
+          <div class="skill-detail" id="skill-detail" role="tabpanel" aria-live="polite">
+            <div class="skill-detail-top"><span class="skill-detail-index">01 / FOCUS AREA</span><span class="skill-level-note">Experience & active learning</span></div>
+            <h3>Software Quality Assurance</h3>
+            <p>My QA foundation comes from ERP testing exposure and ongoing structured practice. I am building confidence in planning, designing, executing and documenting tests.</p>
+            <div class="skill-pills"><span>Manual Testing</span><span>Test Case Design</span><span>Test Execution</span><span>Bug Reporting</span><span>Smoke Testing</span><span>Regression Testing</span><span>STLC</span><span>Jira</span></div>
+            <div class="skill-related"><span>RELATED PROJECT</span><a href="#work" data-highlight-project="testflow">TestFlow <span>↗</span></a><a href="#work" data-highlight-project="employee">ERP testing experience <span>↗</span></a></div>
+          </div>
+        </div>
+        <div class="learning-panel"><div><p class="eyebrow">CURRENT LEARNING TRACK</p><h3>From test design to automation.</h3><p>Postman · Advanced SQL · JavaScript · Playwright · GitHub Actions</p></div><div class="learning-stamp"><span>IN PROGRESS</span><strong>2026</strong></div></div>
+      </div>
+    </section>
+
+    <section class="map-section section-shell" id="approach">
+      <div class="container map-layout">
+        <div><p class="eyebrow">05 / HOW THE PIECES CONNECT</p><h2>My learning <span>map.</span></h2><p class="map-intro">Explore how my interests, skills and projects connect. Select a node to see the relationship.</p><div class="map-explainer" id="map-explainer"><span class="map-explainer-label">SELECT A NODE</span><h3>Curiosity connects everything.</h3><p>My goal is to combine software engineering knowledge with a quality-first mindset.</p></div></div>
+        <div class="knowledge-map" aria-label="Interactive skills and projects map">
+          <svg class="map-lines" viewBox="0 0 600 430" preserveAspectRatio="none" aria-hidden="true"><path d="M300 215 L125 90 M300 215 L475 90 M300 215 L125 340 M300 215 L475 340 M125 90 L475 90 M125 340 L475 340 M125 90 L125 340 M475 90 L475 340"/></svg>
+          <button class="map-node node-center" type="button" data-node="quality"><span>CORE FOCUS</span><strong>Software<br>Quality</strong></button>
+          <button class="map-node node-one" type="button" data-node="manual"><span>SKILL</span><strong>Manual QA</strong></button>
+          <button class="map-node node-two" type="button" data-node="api"><span>SKILL</span><strong>API & SQL</strong></button>
+          <button class="map-node node-three" type="button" data-node="testflow"><span>PROJECT</span><strong>TestFlow</strong></button>
+          <button class="map-node node-four" type="button" data-node="development"><span>SKILL</span><strong>Development</strong></button>
+          <span class="map-caption">A GROWING PROFESSIONAL ECOSYSTEM</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey-section section-shell" id="journey">
+      <div class="container journey-grid">
+        <div><p class="eyebrow">06 / EDUCATION & DEVELOPMENT</p><h2>The foundation<br><span>behind my work.</span></h2><p class="journey-intro">My academic journey built the foundation for my interest in software engineering, practical problem-solving and continuous learning.</p><a class="text-link" href="./assets/Dhananjana%20Anuradhi%20Resume.pdf" download="Dhananjana-Anuradhi-CV.pdf">View my CV <span>↓</span></a></div>
+        <div class="education-stack">
+          <article class="education-card education-featured"><span class="education-number">01</span><div><span class="education-type">UNDERGRADUATE DEGREE</span><h3>BSc (Hons) Computer Science<br>(Software Engineering)</h3><p>University of Wolverhampton · Delivered through CINEC Campus</p><strong>Second Class (First Division)</strong></div><span class="education-arrow">↗</span></article>
+          <article class="education-card"><span class="education-number">02</span><div><span class="education-type">HIGHER NATIONAL DIPLOMA</span><h3>Higher National Diploma in Software Engineering</h3><p>National Institute of Business Management (NIBM)</p><strong>Merit Pass · GPA 3.77</strong></div></article>
+          <article class="education-card"><span class="education-number">03</span><div><span class="education-type">DIPLOMA</span><h3>Diploma in Software Engineering</h3><p>National Institute of Business Management (NIBM)</p><strong>Distinction · GPA 3.87</strong></div></article>
+        </div>
+      </div>
+      <div class="container toolbelt"><div><p class="eyebrow">TOOLS & TECHNOLOGIES</p><h3>Things I work with</h3></div><div class="toolbelt-list"><span>Java</span><span>JavaScript</span><span>React</span><span>Spring Boot</span><span>PHP</span><span>MySQL</span><span>MariaDB</span><span>MongoDB</span><span>Microsoft Access</span><span>Postman <small>learning</small></span><span>Playwright <small>learning</small></span><span>Git & GitHub</span><span>Jira</span><span>VS Code</span></div></div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact">
+      <div class="container contact-layout"><div><p class="eyebrow">07 / HAVE A ROLE OR PROJECT IN MIND?</p><h2>Let's make<br><span>something better.</span></h2><p>I'm interested in suitable opportunities in Software Quality Assurance, software engineering and IT project support. I'd be happy to connect and discuss how I can contribute.</p><a class="button button-primary contact-email" href="mailto:dhanjanaanuradhi@gmail.com">Start a conversation <span>↗</span></a></div><div class="contact-card"><span class="contact-card-label">FIND ME AROUND THE WEB</span><a href="mailto:dhanjanaanuradhi@gmail.com"><span>Email</span><strong>dhanjanaanuradhi@gmail.com ↗</strong></a><a href="https://www.linkedin.com/in/dhananjana-anuradhi/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Connect professionally ↗</strong></a><a href="https://github.com/DhananjanaAnuradhi" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>Explore my repositories ↗</strong></a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><a class="brand" href="#home"><span class="brand-mark">A</span><span>ANURADHI<span class="brand-dot">.</span></span></a><p>Thoughtful work. Continuous learning. Better software.</p><a href="#home">Back to top ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> L.M.N.D. Anuradhi</span><span>DESIGNED & BUILT WITH CARE IN SRI LANKA</span></div></footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><span class="eyebrow">PROJECT CASE STUDY</span><button class="dialog-close" type="button" aria-label="Close project details">×</button></div><div class="dialog-content" id="dialog-content"></div></dialog>
+  <dialog class="search-dialog" id="search-dialog" aria-label="Search portfolio"><div class="search-box"><span class="search-symbol">⌕</span><input id="site-search" type="search" placeholder="Search projects, skills, experience…" autocomplete="off"><kbd>ESC</kbd></div><div class="search-results" id="search-results"><p class="search-hint">Try “TestFlow”, “Postman” or “experience”.</p></div><div class="search-footer"><span>PORTFOLIO QUICK SEARCH</span><span>ENTER TO OPEN · ESC TO CLOSE</span></div></dialog>
+</body>
+</html>
