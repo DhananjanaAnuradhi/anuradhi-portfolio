@@ -38,6 +38,10 @@
 .eyebrow{font-size:12px;font-weight:800;color:var(--lime);letter-spacing:1.8px}
 :root[data-theme=light] .eyebrow{color:#2f4f16}
 :root .contact-section .eyebrow{color:#c5ef76}
+:root[data-theme=light] .site-footer .brand{color:#eaf0f2}
+:root[data-theme=light] .site-footer .brand-dot{color:#c5ef76}
+:root[data-theme=light] .site-footer .brand-mark{background:#c5ef76;color:#15242e}
+:root[data-theme=light] .site-footer .footer-main>a:last-child{color:#c5ef76}
 .experience-period{font-size:11px;font-weight:800}.experience-type{font-size:10px;font-weight:800;color:var(--text)}.experience-heading h3{font-weight:800}.experience-org{font-size:14px}
 .experience-entry{align-items:start}.experience-rail{min-height:100%;display:flex;flex-direction:column}.experience-period{display:block;line-height:1.5}.experience-heading{align-items:flex-start}.experience-heading>div{min-width:0}.experience-heading h3,.experience-org,.experience-type{margin-left:0}.experience-index{flex:none;min-width:24px;text-align:right}
 .experience-entry{grid-template-columns:220px minmax(0,1fr);column-gap:45px}.experience-rail{width:220px;padding-left:25px}.experience-period{width:195px;white-space:nowrap}.experience-heading{display:grid;grid-template-columns:minmax(0,1fr) 24px;column-gap:20px}.experience-heading>div{display:grid;grid-template-rows:17px 30px 24px;align-content:start}.experience-type{height:17px;line-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.experience-heading h3{margin-top:0;line-height:30px}.experience-org{margin-top:0;line-height:24px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.experience-index{width:24px}
