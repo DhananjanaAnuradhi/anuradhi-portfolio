@@ -160,3 +160,15 @@
 }
 
 .site-footer{padding:12px 0 8px}.footer-main{padding-bottom:8px}.footer-bottom{padding-top:8px}
+
+.hero-role{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;column-gap:9px}
+.role-marker{grid-column:1;grid-row:1;align-self:start;line-height:1.2;margin-top:2px}
+.hero-role-copy{grid-column:2;grid-row:1;display:flex;flex-wrap:wrap;align-items:center;column-gap:9px;row-gap:4px;min-width:0}
+.role-item{white-space:nowrap}
+.role-divider{margin-left:9px}
+.availability-text{min-width:0}
+@media(max-width:540px){
+    .availability{display:grid;grid-template-columns:7px minmax(0,1fr) 42px;align-items:start}
+    .availability .pulse-dot{margin-top:6px}
+    .availability-line{width:auto;margin:9px 0 0}
+}
