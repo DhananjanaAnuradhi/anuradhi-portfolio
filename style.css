@@ -168,6 +168,9 @@
 .role-divider{margin-left:9px}
 .availability-text{min-width:0}
 @media(max-width:540px){
+    .hero-visual{min-height:420px}
+    .portrait-index{z-index:4;bottom:0;color:var(--text);text-shadow:0 2px 8px var(--bg)}
+    .floating-card-bottom{bottom:36px}
     .availability{display:grid;grid-template-columns:7px minmax(0,1fr) 42px;align-items:start}
     .availability .pulse-dot{margin-top:6px}
     .availability-line{width:auto;margin:9px 0 0}
